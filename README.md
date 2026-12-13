@@ -28,7 +28,7 @@ On Jetson Orin Nano, the full detection, tracking and alert pipeline reaches **6
 
 ## Pretrained models
 
-The companion archive `visapp2027-weights.tar` (1.79 GB) contains 24 PyTorch checkpoints and one ONNX model. Each training recipe has weights for seeds 7, 11 and 23.
+The companion archive [`visapp2027-weights.tar`](https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar) (1.79 GB) contains 24 PyTorch checkpoints and one ONNX model. Each training recipe has weights for seeds 7, 11 and 23.
 
 | Model | `--method` | Resources |
 |:--|:--|:--|
@@ -39,11 +39,10 @@ The companion archive `visapp2027-weights.tar` (1.79 GB) contains 24 PyTorch che
 
 See the [checkpoint catalog](configs/paper_models.json) for file paths and selected epochs.
 
-The pretrained weights are not yet public. You can [train from scratch](#training) and use `--trained` for inference and evaluation.
-
 Unpack the weights from the repository root. The check runs on CPU with Python 3.10.
 
 ```bash
+curl -fLO https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar
 tar -xf visapp2027-weights.tar
 python tools/reproduce.py check
 ```
