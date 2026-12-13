@@ -1,0 +1,14 @@
+# EvRT-DETR training and ONNX export. Install CUDA builds of torch and torchvision first.
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+scipy==1.13.1
+h5py==3.11.0
+pandas==2.2.3
+tqdm==4.65.0
+PyYAML==6.0.2
+psutil==5.9.8
+ipython==8.37.0
+opencv-python==4.10.0.84
+pycocotools==2.0.8
+onnx==1.16.2

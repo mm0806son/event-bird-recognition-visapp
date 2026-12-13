@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="285" viewBox="0 0 1000 285">
+<style>text {font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="16.00" y="24.00" fill="#222222" font-size="21" font-weight="700" text-anchor="start">(a) Bird monitoring</text>
+<text x="390.00" y="24.00" fill="#222222" font-size="21" font-weight="700" text-anchor="start">(b) Small-target recognition</text>
+<text x="720.00" y="24.00" fill="#222222" font-size="21" font-weight="700" text-anchor="start">(c) Embedded monitoring</text>
+<g id="wind-farm-context">
+<path d="M20,233 L350,233" stroke="#cccccc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M274,233 L277,111 L281,111 L285,233 Z" stroke="#8195a3" stroke-width="1" fill="#d9e2e8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M279,111 L282.0,68.30000000000001 L279.0,63.176 L276.0,111.0 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M279,111 L314.4792847415955,134.9480762113533 L320.416798910587,134.912 L280.5,108.40192378864668 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M279,111 L240.52071525840446,129.75192378864668 L237.583201089413,134.912 L280.5,113.59807621135332 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="279" cy="111" r="4" fill="#8195a3" stroke="none"/>
+<path d="M328,233 L331,155 L335,155 L339,233 Z" stroke="#8195a3" stroke-width="1" fill="#d9e2e8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M333,155 L336.0,127.7 L333.0,124.424 L330.0,155.0 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M333,155 L355.1424935233152,171.24807621135332 L359.479592746113,170.288 L334.5,152.40192378864668 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M333,155 L307.8575064766848,166.0519237886467 L306.520407253887,170.288 L334.5,157.59807621135332 Z" stroke="#8195a3" stroke-width="1" fill="#f5f8fb" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="333" cy="155" r="4" fill="#8195a3" stroke="none"/>
+<path d="M58,205 L214,73 L230,211" stroke="#cccccc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="29.00" y="199.00" width="29.00" height="20.00" rx="0" fill="white" stroke="#222222" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="59" cy="209" r="5" fill="#0072b2" stroke="none"/>
+<path d="M43,219 L43,234" stroke="#222222" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M110,112 Q112.5,109.75 115,113.0 Q117.5,109.75 120,112" stroke="#222222" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M157,139 Q161.0,135.4 165,140.6 Q169.0,135.4 173,139" stroke="#222222" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M209,172 Q214.5,167.05 220,174.2 Q225.5,167.05 231,172" stroke="#222222" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M122,92 L219,149" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M214.55228377139335,142.35035186270815 L219,149 L211.02640693076393,148.35052824062137" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.00" y="262.00" fill="#222222" font-size="21" font-weight="400" text-anchor="start">Event camera</text>
+<text x="264.00" y="262.00" fill="#222222" font-size="21" font-weight="400" text-anchor="start">Turbines</text>
+</g>
+<path d="M350,147 L382,147" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M374.79642318117857,143.52027572711015 L382,147 L374.79642318117857,150.47972427288985" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="397.00" y="55.00" width="270.00" height="150.00" rx="0" fill="white" stroke="#cccccc" stroke-width="1" stroke-dasharray=""/>
+<defs><clipPath id="event-clip-1"><rect x="397" y="55" width="270" height="150"/></clipPath></defs><g clip-path="url(#event-clip-1)">
+<rect x="525.75" y="130.00" width="8.33" height="8.33" rx="0" fill="#8b5b9e" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="534.08" y="130.00" width="8.33" height="8.33" rx="0" fill="#8b5b9e" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="534.08" y="138.33" width="8.33" height="8.33" rx="0" fill="#d55e00" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="542.42" y="138.33" width="8.33" height="8.33" rx="0" fill="#d55e00" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="494.50" y="98.75" width="75.00" height="62.50" rx="0" fill="none" stroke="#666666" stroke-width="1.7" stroke-dasharray="4 3"/>
+</g>
+<text x="532.00" y="262.00" fill="#222222" font-size="21" font-weight="400" text-anchor="middle">Bird detection</text>
+<path d="M674,147 L708,147" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M700.7964231811786,143.52027572711015 L708,147 L700.7964231811786,150.47972427288985" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="744.00" y="49.00" width="218.00" height="40.00" rx="0" fill="white" stroke="#222222" stroke-width="1" stroke-dasharray=""/>
+<text x="853.00" y="75.00" fill="#222222" font-size="21" font-weight="400" text-anchor="middle">Event windows</text>
+<path d="M853,92 L853,102" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M856.4797242728898,94.79642318117858 L853,102 L849.5202757271102,94.79642318117858" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="744.00" y="105.00" width="218.00" height="40.00" rx="0" fill="white" stroke="#222222" stroke-width="1" stroke-dasharray=""/>
+<text x="853.00" y="131.00" fill="#222222" font-size="21" font-weight="400" text-anchor="middle">Bird detection</text>
+<path d="M853,148 L853,158" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M856.4797242728898,150.7964231811786 L853,158 L849.5202757271102,150.7964231811786" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="744.00" y="161.00" width="218.00" height="40.00" rx="0" fill="white" stroke="#222222" stroke-width="1" stroke-dasharray=""/>
+<text x="853.00" y="187.00" fill="#222222" font-size="21" font-weight="400" text-anchor="middle">Temporal association</text>
+<path d="M853,204 L853,214" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M856.4797242728898,206.7964231811786 L853,214 L849.5202757271102,206.7964231811786" stroke="#666666" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="744.00" y="217.00" width="218.00" height="40.00" rx="0" fill="white" stroke="#222222" stroke-width="1" stroke-dasharray=""/>
+<text x="853.00" y="243.00" fill="#222222" font-size="21" font-weight="400" text-anchor="middle">Confirmed bird alerts</text>
+</svg>

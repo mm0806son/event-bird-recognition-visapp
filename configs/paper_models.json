@@ -1,0 +1,162 @@
+{
+  "rvt": {
+    "7": {
+      "epoch": 26,
+      "last_validation": 66,
+      "path": "weights/paper/rvt/seed-7/epoch026.pt",
+      "bytes": 17666028
+    },
+    "11": {
+      "epoch": 12,
+      "last_validation": 66,
+      "path": "weights/paper/rvt/seed-11/epoch012.pt",
+      "bytes": 17666028
+    },
+    "23": {
+      "epoch": 14,
+      "last_validation": 66,
+      "path": "weights/paper/rvt/seed-23/epoch014.pt",
+      "bytes": 17666028
+    }
+  },
+  "smamba": {
+    "7": {
+      "epoch": 6,
+      "last_validation": 38,
+      "path": "weights/paper/smamba/seed-7/best_epoch006_weights.pt",
+      "bytes": 66918498
+    },
+    "11": {
+      "epoch": 10,
+      "last_validation": 36,
+      "path": "weights/paper/smamba/seed-11/best_epoch010_weights.pt",
+      "bytes": 66918498
+    },
+    "23": {
+      "epoch": 8,
+      "last_validation": 40,
+      "path": "weights/paper/smamba/seed-23/best_epoch008_weights.pt",
+      "bytes": 66918498
+    }
+  },
+  "baseline": {
+    "7": {
+      "epoch": 22,
+      "last_validation": 66,
+      "path": "weights/paper/baseline/seed-7/epoch022_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 24,
+      "last_validation": 66,
+      "path": "weights/paper/baseline/seed-11/epoch024_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 18,
+      "last_validation": 66,
+      "path": "weights/paper/baseline/seed-23/epoch018_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  },
+  "scaling": {
+    "7": {
+      "epoch": 30,
+      "last_validation": 66,
+      "path": "weights/paper/scaling/seed-7/epoch030_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 26,
+      "last_validation": 66,
+      "path": "weights/paper/scaling/seed-11/epoch026_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 22,
+      "last_validation": 66,
+      "path": "weights/paper/scaling/seed-23/epoch022_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  },
+  "paste": {
+    "7": {
+      "epoch": 14,
+      "last_validation": 34,
+      "path": "weights/paper/paste/seed-7/epoch014_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 14,
+      "last_validation": 34,
+      "path": "weights/paper/paste/seed-11/epoch014_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 14,
+      "last_validation": 34,
+      "path": "weights/paper/paste/seed-23/epoch014_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  },
+  "density": {
+    "7": {
+      "epoch": 38,
+      "last_validation": 58,
+      "path": "weights/paper/density/seed-7/epoch038_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 26,
+      "last_validation": 46,
+      "path": "weights/paper/density/seed-11/epoch026_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 20,
+      "last_validation": 40,
+      "path": "weights/paper/density/seed-23/epoch020_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  },
+  "simulated": {
+    "7": {
+      "epoch": 20,
+      "last_validation": 40,
+      "path": "weights/paper/simulated/seed-7/epoch020_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 24,
+      "last_validation": 44,
+      "path": "weights/paper/simulated/seed-11/epoch024_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 16,
+      "last_validation": 36,
+      "path": "weights/paper/simulated/seed-23/epoch016_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  },
+  "augmented": {
+    "7": {
+      "epoch": 16,
+      "last_validation": 26,
+      "path": "weights/paper/augmented/seed-7/epoch016_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "11": {
+      "epoch": 18,
+      "last_validation": 28,
+      "path": "weights/paper/augmented/seed-11/epoch018_ema_transfer.pt",
+      "bytes": 80883078
+    },
+    "23": {
+      "epoch": 20,
+      "last_validation": 30,
+      "path": "weights/paper/augmented/seed-23/epoch020_ema_transfer.pt",
+      "bytes": 80883078
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "epochs": 66,
+  "validation_every": 2,
+  "chunk_length": 4,
+  "learning_rate": 7.071067811865475e-05,
+  "weight_decay": 0.0001,
+  "gradient_clip": 10.0,
+  "normalization": "official_BN",
+  "pct_start": 0.005,
+  "div_factor": 20.0,
+  "final_div_factor": 10000.0,
+  "score_floor": 0.001,
+  "nms_iou": 0.65,
+  "max_detections": 100,
+  "observation_window_us": 33333,
+  "model": "SMamba"
+}

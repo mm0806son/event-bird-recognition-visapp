@@ -1,0 +1,64 @@
+{
+  "frame_epochs": 66,
+  "temporal_epochs": 33,
+  "chunk_length": 4,
+  "validation_every": 2,
+  "checkpoint_every": 6,
+  "frame_learning_rate": 0.0002,
+  "temporal_learning_rate": 5e-05,
+  "weight_decay": 0.0,
+  "gradient_clip": 5.0,
+  "ema_momentum": 0.9999,
+  "pct_start": 0.005,
+  "div_factor": 20.0,
+  "final_div_factor": 500.0,
+  "score_floor": 0.001,
+  "max_detections": 100,
+  "observation_window_us": 33333,
+  "normalization": "official_bn",
+  "precision": "FP32",
+  "external_pretraining": null,
+  "selection": "validation_bird_AP50_95_first_max",
+  "augmentation": {
+    "name": "far_bird_paste_v1",
+    "apply_to": "train_only",
+    "bank_path": "banks/real",
+    "bank_source": "EV-Flying training tracks",
+    "chunk_probability": 0.287,
+    "paste_count_probabilities": {
+      "1": 0.75,
+      "2": 0.25
+    },
+    "scale_log_uniform": [
+      1.0,
+      1.0
+    ],
+    "keep_exponent_uniform": [
+      1.0,
+      2.0
+    ],
+    "horizontal_flip_probability": 0.5,
+    "min_box_side_px": 8.0,
+    "max_box_sqrt_area_px": null,
+    "min_visible_events": 5,
+    "border_margin_px": 4.0,
+    "gt_clearance_px": 8.0,
+    "placement_attempts": 20,
+    "track_attempts": 10,
+    "sensor_wh": [
+      1280,
+      720
+    ],
+    "condition": "R0",
+    "visibility_resamples": 0,
+    "condition_note": "Paste at original size.",
+    "rate_matching": "Match paste frequency to spatial scaling using the training split."
+  },
+  "frame_batch": "supervised_frames_in_shuffled_chunk_max4",
+  "temporal_batch": 1,
+  "state_policy": "reset_each_train_chunk_and_validation_recording_gap",
+  "evaluation": "native_DETR_no_NMS_project_101point_AP",
+  "cycle_momentum": true,
+  "ema_update": "official_evlearn_update_ema_model_parameters_and_buffers_including_scalar_cast",
+  "temporal_freezing": "all_detector_parameters_backbone_encoder_eval_decoder_train_BN_buffers_update"
+}
