@@ -28,7 +28,7 @@
 
 ## 预训练模型
 
-配套权重包 [`visapp2027-weights.tar`](https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar)（1.79 GB）包含 24 份 PyTorch 检查点和 1 个 ONNX 模型。每种训练方案均提供随机种子 7、11 和 23 对应的权重。
+配套权重包 `visapp2027-weights.tar`（1.79 GB）包含 24 份 PyTorch 检查点和 1 个 ONNX 模型。每种训练方案均提供随机种子 7、11 和 23 对应的权重。
 
 | 模型 | `--method` | 相关资源 |
 |:--|:--|:--|
@@ -39,10 +39,11 @@
 
 各检查点的文件路径和选中的训练轮次见[模型清单](configs/paper_models.json)。
 
+预训练权重暂未公开。可以先[从头训练](#训练)，然后加上 `--trained` 运行推理和评估。
+
 在仓库根目录解包，用 Python 3.10 核对模型文件。这一步只需 CPU。
 
 ```bash
-curl -fLO https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar
 tar -xf visapp2027-weights.tar
 python tools/reproduce.py check
 ```

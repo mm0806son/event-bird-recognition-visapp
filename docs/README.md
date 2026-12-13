@@ -32,10 +32,11 @@ python -m unittest discover -s tests
 
 ## Evaluation
 
+The pretrained weights are not yet public. You can [train from scratch](#training) and use `--trained` for inference and evaluation.
+
 Extract the companion archive once into the repository root. `check` replays checkpoint selection from validation scores and checks file sizes against the [catalog](../configs/paper_models.json). The archive contains inference parameters and omits the optimizer state needed to resume training.
 
 ```bash
-curl -fLO https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar
 tar -xf visapp2027-weights.tar
 python tools/reproduce.py check
 ```

@@ -32,10 +32,11 @@ python -m unittest discover -s tests
 
 ## 评估
 
+预训练权重暂未公开。可以先[从头训练](#训练)，然后加上 `--trained` 运行推理和评估。
+
 在仓库根目录解包一次即可。`check` 根据验证分数重放模型选择，核对[权重清单](../configs/paper_models.json)中的轮次和文件大小。权重包保留推理所需参数，不包含续训用的优化器状态。
 
 ```bash
-curl -fLO https://github.com/mm0806son/event-bird-recognition-visapp/releases/download/v1.0.0/visapp2027-weights.tar
 tar -xf visapp2027-weights.tar
 python tools/reproduce.py check
 ```
